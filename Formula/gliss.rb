@@ -4,30 +4,30 @@
 class Gliss < Formula
   desc "Gliss builder client: sign in, release, status, diagnose and the MCP server"
   homepage "https://glissando.dev"
-  version "0.1.18"
+  version "0.1.19"
   license :cannot_represent
 
   conflicts_with "gliss-preprod", because: "both install the gliss command"
 
   on_macos do
     on_arm do
-      url "https://get.glissando.dev/cli/0.1.18/gliss_0.1.18_darwin_arm64.tar.gz"
-      sha256 "09bb9402c7ad6fb4b4a1cf530c3d3cefbd1c7a677a275b7540602d3fac66253c"
+      url "https://get.glissando.dev/cli/0.1.19/gliss_0.1.19_darwin_arm64.tar.gz"
+      sha256 "3f4c4a29d97caca372358704ed9641d1f2ff9b9533e85045ab8e52eb40b63daa"
     end
     on_intel do
-      url "https://get.glissando.dev/cli/0.1.18/gliss_0.1.18_darwin_amd64.tar.gz"
-      sha256 "38bb389c2cc2153c4c745a59b1cf156dadd8d006e75ef6e2c2a0c62cd12711db"
+      url "https://get.glissando.dev/cli/0.1.19/gliss_0.1.19_darwin_amd64.tar.gz"
+      sha256 "a7727f30babbd2665fa0a58d17098638ec55f6f963067c9e27edd30ee03aa572"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://get.glissando.dev/cli/0.1.18/gliss_0.1.18_linux_arm64.tar.gz"
-      sha256 "aa7f2fc6c9da9fbd02f56ca902a44672cd4fe29dc8a5d371d0d22e72b858c387"
+      url "https://get.glissando.dev/cli/0.1.19/gliss_0.1.19_linux_arm64.tar.gz"
+      sha256 "a6fa9e78f81a7e6e54e68fa1d92c9b12a58744513e41b9e1993b220fa1db9591"
     end
     on_intel do
-      url "https://get.glissando.dev/cli/0.1.18/gliss_0.1.18_linux_amd64.tar.gz"
-      sha256 "8cf1676e8f39c5900680947ad5de386be5f71cea3ccf28143b9804559b942a63"
+      url "https://get.glissando.dev/cli/0.1.19/gliss_0.1.19_linux_amd64.tar.gz"
+      sha256 "7c07152a7c158c48d3a8e3c2f7bbe044cdd3d2e49a17b10e70da2650304b5f1b"
     end
   end
 
